@@ -1,6 +1,1 @@
-Welcome!
-
-[Getting Started](./getting-started)
-
-
-
+This wiki aims to outline the core features of grakkit. Select a category from the sidebar to continue.
