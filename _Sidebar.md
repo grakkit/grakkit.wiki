@@ -1,6 +1,6 @@
 * [Home](https://github.com/hb432/grakkit/wiki)
   * [Getting Started](https://github.com/hb432/grakkit/wiki/Getting-Started)
-  * [A Note About ScriptCraft](https://github.com/hb432/grakkit/wiki/ScriptCraft)
+  * [ScriptCraft](https://github.com/hb432/grakkit/wiki/ScriptCraft)
 * [Grakkit](https://github.com/hb432/grakkit/wiki/Grakkit)
   * [Scripts](https://github.com/hb432/grakkit/wiki/Scripts)
   * [Custom Commands](https://github.com/hb432/grakkit/wiki/Custom-Commands)
