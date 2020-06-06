@@ -1,0 +1,24 @@
+# Live Scripting In Minecraft (with `/js`)
+Anyone who's spent at least 5 minutes working with JavaScript knows how much easier things become when you don't have to fully rely on the documentation -- and considering that the "documentation" we're working with here was meant for Java development, that fact rings especially true.
+
+By typing `/js ` (note the space) the game will tab-complete available properties in the global context. You can then type these properties, add a `.` character, and see all of that object's sub-properties appear. The best part? You can then press enter to execute that code in real-time. No refresh of the script, no reload of the server, none of that. Just tab-complete, execute, and voila.
+
+If you've ever used browser DevTools before, it's basically just that, but for Minecraft.
+
+# Code Examples
+These code examples serve to act as a launching point for more complex scripts and projects, working as a rough baseline for how things work in the Grakkit ecosystem.
+
+This first example will add another row of hearts to a player's health bar when they respawn. It's like a patronizing forgiveness system.
+```javascript
+core.event('org.bukkit.event.player.PlayerRespawnEvent', event => event.player.maxHealth += 20);
+```
+
+This one will set your name in the tab list to "Rick Astley"
+```javascript
+self.playerListName = 'Rick Astley'
+```
+
+This one will reduce the fuse time of all newly spawned creepers to half a second.
+```javascript
+core.event('org.bukkit.event.entity.EntitySpawnEvent', event => `${event.entity.type}` === 'CREEPER' && (event.entity.maxFuseTicks = 10))
+```
