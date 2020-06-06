@@ -1,3 +1,5 @@
+### Categories: [Getting Started](https://github.com/hb432/grakkit/wiki/Getting-Started) | [ScriptCraft](https://github.com/hb432/grakkit/wiki/ScriptCraft)
+
 # Welcome
 Welcome to the Grakkit wiki. This wiki aims to explain the core features of Grakkit, including custom commands, events, modules, and more.
 
