@@ -7,7 +7,7 @@ Download one of the archives listed, extract the contents somewhere, and use `<g
 
 **GraalVM Download:** [Windows](https://github.com/graalvm/graalvm-ce-builds/releases/download/vm-20.0.0/graalvm-ce-java11-windows-amd64-20.0.0.zip) | [Mac](https://github.com/graalvm/graalvm-ce-builds/releases/download/vm-20.0.0/graalvm-ce-java11-darwin-amd64-20.0.0.tar.gz) | [Linux](https://github.com/graalvm/graalvm-ce-builds/releases/download/vm-20.0.0/graalvm-ce-java11-linux-amd64-20.0.0.tar.gz)
 
-# Pre-Requisite: Paper?
+# Pre-Requisite: Paper
 Download the latest version of PaperMC, and move the JAR into your server's directory and point to it when launching the server. Again, you can join our [discord server](https://discord.gg/e682hwR) if you still need help setting things up.
 
 *Note: While this plugin does work with Bukkit & Spigot, the enhanced performance of PaperMC in addition to many useful features in the API means that Paper is HIGHLY recommended for the smooth operation of a server with Grakkit installed.*
