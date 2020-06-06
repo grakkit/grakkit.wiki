@@ -1,4 +1,6 @@
-### Return To [Home](https://github.com/hb432/grakkit/wiki)
+## Home | [Grakkit](https://github.com/hb432/grakkit/wiki/Grakkit) | [Modules](https://github.com/hb432/grakkit/wiki/Modules)
+
+[Index](https://github.com/hb432/grakkit/wiki/Grakkit) | Getting Started | [ScriptCraft](https://github.com/hb432/grakkit/wiki/ScriptCraft)
 
 # Pre-Requisite: GraalVM
 Download one of the archives listed, extract the contents somewhere, and use `<graalvm>/bin/java` as your java path when launching a server, with `<graalvm>` referring to the directory to which you extracted GraalVM. If you're still confused, ask a developer on our [discord server](https://discord.gg/e682hwR) for help.
