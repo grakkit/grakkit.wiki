@@ -2,6 +2,9 @@
 
 Index | [Scripts](https://github.com/hb432/grakkit/wiki/Scripts) | [Custom Commands](https://github.com/hb432/grakkit/wiki/Custom-Commands) | [Events](https://github.com/hb432/grakkit/wiki/Events) | [Web Requests](https://github.com/hb432/grakkit/wiki/Web-Requests) | [Async Code](https://github.com/hb432/grakkit/wiki/Async-Code) | [Using Javadocs](https://github.com/hb432/grakkit/wiki/Using-Javadocs) | [Tweaking](https://github.com/hb432/grakkit/wiki/Tweaking)
 
+### Important!
+Single-Line comments in JavaScript do not parse properly in Grakkit. We're looking into this issue and will remove this section once a solution is found.
+
 # Live Scripting In Minecraft (with `/js`)
 Anyone who's spent at least 5 minutes working with JavaScript knows how much easier things become when you don't have to fully rely on the documentation -- and considering that the "documentation" we're working with here was meant for Java development, that fact rings especially true.
 
