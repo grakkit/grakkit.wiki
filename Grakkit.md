@@ -12,7 +12,7 @@ By typing `/js ` (note the space) the game will tab-complete available propertie
 
 When using the `js` command, you have access to a special `self` variable which refers to the player running the command (aka you). This variable should not be used outside of the `js` command, as it only exists in that context, however it can be a great tool for testing out player-related code.
 
-If you've ever used browser DevTools before, it's basically just that, but for Minecraft.
+In summary, if you've ever used browser DevTools before, it's basically just that, but for Minecraft.
 
 # Code Examples
 These code examples serve to act as a launching point for more complex scripts and projects, working as a rough baseline for how things work in the Grakkit ecosystem.
