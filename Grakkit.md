@@ -10,14 +10,16 @@ Anyone who's spent at least 5 minutes working with JavaScript knows how much eas
 
 By typing `/js ` (note the space) the game will tab-complete available properties in the global context. You can then type these properties, add a `.` character, and see all of that object's sub-properties appear. The best part? You can then press enter to execute that code in real-time. No refresh of the script, no reload of the server, none of that. Just tab-complete, execute, and voila.
 
+When using the `js` command, you have access to a special variable (self) which refers to the player running the command (aka you). This variable should not be used outside of the `js` command, as it only exists in that context, however it can be a great tool for testing out player-related code.
+
 If you've ever used browser DevTools before, it's basically just that, but for Minecraft.
 
 # Code Examples
 These code examples serve to act as a launching point for more complex scripts and projects, working as a rough baseline for how things work in the Grakkit ecosystem.
 
-This first example will add another row of hearts to a player's health bar when they respawn. It's like a patronizing forgiveness system.
+This first example will strike all online players with lightning.
 ```javascript
-core.event('org.bukkit.event.player.PlayerRespawnEvent', event => event.player.maxHealth += 20);
+server.onlinePlayers.forEach(player => player.world.strikeLightning(player.location))
 ```
 
 This one will set your name in the tab list to "Rick Astley"
@@ -25,7 +27,7 @@ This one will set your name in the tab list to "Rick Astley"
 self.playerListName = 'Rick Astley'
 ```
 
-This one will reduce the fuse time of all newly spawned creepers to half a second.
+Want to be invincible in survival mode? This should do the trick.
 ```javascript
-core.event('org.bukkit.event.entity.EntitySpawnEvent', event => `${event.entity.type}` === 'CREEPER' && (event.entity.maxFuseTicks = 10))
+self.invulnerable = true;
 ```
