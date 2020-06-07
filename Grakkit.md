@@ -22,12 +22,12 @@ This first example will strike all online players with lightning.
 server.onlinePlayers.forEach(player => player.world.strikeLightning(player.location))
 ```
 
-This one will set your name in the tab list to "Rick Astley" (JS command only)
+This one will set your name in the tab list to "Rick Astley" (`js` command only)
 ```javascript
 self.playerListName = 'Rick Astley'
 ```
 
-Want to be invincible in survival mode? This should do the trick. (JS command only)
+Want to be invincible in survival mode? This should do the trick. (`js` command only)
 ```javascript
 self.invulnerable = true;
 ```
