@@ -29,5 +29,5 @@ self.playerListName = 'Rick Astley'
 
 Want to be invincible in survival mode? This should do the trick. (`js` command only)
 ```javascript
-self.invulnerable = true;
+self.invulnerable = true
 ```
