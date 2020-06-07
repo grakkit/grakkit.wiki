@@ -10,7 +10,7 @@ Anyone who's spent at least 5 minutes working with JavaScript knows how much eas
 
 By typing `/js ` (note the space) the game will tab-complete available properties in the global context. You can then type these properties, add a `.` character, and see all of that object's sub-properties appear. The best part? You can then press enter to execute that code in real-time. No refresh of the script, no reload of the server, none of that. Just tab-complete, execute, and voila.
 
-When using the `js` command, you have access to a special variable (self) which refers to the player running the command (aka you). This variable should not be used outside of the `js` command, as it only exists in that context, however it can be a great tool for testing out player-related code.
+When using the `js` command, you have access to a special `self` variable which refers to the player running the command (aka you). This variable should not be used outside of the `js` command, as it only exists in that context, however it can be a great tool for testing out player-related code.
 
 If you've ever used browser DevTools before, it's basically just that, but for Minecraft.
 
