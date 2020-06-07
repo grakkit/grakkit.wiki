@@ -5,6 +5,7 @@
   * [Scripts](https://github.com/hb432/grakkit/wiki/Scripts)
   * [Custom Commands](https://github.com/hb432/grakkit/wiki/Custom-Commands)
   * [Events](https://github.com/hb432/grakkit/wiki/Events)
+  * [Persistent Data Storage](https://github.com/hb432/grakkit/wiki/Persistent-Data-Storage)
   * [Web Requests](https://github.com/hb432/grakkit/wiki/Web-Requests)
   * [Async Code](https://github.com/hb432/grakkit/wiki/Async-Code)
   * [Using Javadocs](https://github.com/hb432/grakkit/wiki/Using-Javadocs)
