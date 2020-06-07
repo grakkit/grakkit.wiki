@@ -1,1 +1,1 @@
-Grakkit is owned and maintained by `hb432` and `RepComm`.
+Grakkit is owned and maintained by hb432 and RepComm.
