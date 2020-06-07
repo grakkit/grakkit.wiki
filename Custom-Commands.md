@@ -38,8 +38,8 @@ core.command({
 This script adds 4 new commands for switching gamemodes (`/gms`, `/gmc`, `/gma`, `/gmsp`):
 ```javascript
 global.gameModes = org.bukkit.GameMode;
-core.command({ name: 'gms', execute: player => player.gameMode = gameModes.SURVIVAL })
-core.command({ name: 'gmc', execute: player => player.gameMode = gameModes.CREATIVE })
-core.command({ name: 'gma', execute: player => player.gameMode = gameModes.ADVENTURE })
-core.command({ name: 'gmsp', execute: player => player.gameMode = gameModes.SPECTATOR })
+core.command({ name: 'gma', execute: player => player.gameMode = gameModes.ADVENTURE });
+core.command({ name: 'gms', execute: player => player.gameMode = gameModes.SURVIVAL });
+core.command({ name: 'gmsp', execute: player => player.gameMode = gameModes.SPECTATOR });
+core.command({ name: 'gmc', execute: player => player.gameMode = gameModes.CREATIVE });
 ```
