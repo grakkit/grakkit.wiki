@@ -11,7 +11,7 @@ Download one of the archives listed, extract the contents somewhere, and use `<g
 
 Download the latest version of PaperMC, move the JAR into your server's directory and point to it when launching the server. Again, you can join our [discord server](https://discord.gg/e682hwR) if you still need help setting things up.
 
-*Note: While this plugin does work with Bukkit & Spigot, the enhanced performance of PaperMC in addition to many useful features in the API means that Paper is HIGHLY recommended for the smooth operation of a server with Grakkit installed. For a more in-depth analysis, click here.*
+*Note: While this plugin does work with Bukkit & Spigot, the enhanced performance of PaperMC in addition to many useful features in the API means that we recommend paper for the smooth operation of a server with Grakkit installed. For a more in-depth analysis, [click here](https://papermc.io).*
 
 **Paper Download:** [https://papermc.io/downloads](https://papermc.io/downloads)
 
