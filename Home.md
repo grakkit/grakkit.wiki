@@ -6,7 +6,7 @@ Index | [Getting Started](https://github.com/hb432/grakkit/wiki/Getting-Started)
 Welcome to the Grakkit wiki. This wiki aims to explain the core features of Grakkit, including custom commands, events, modules, and more.
 
 # What is Grakkit?
-Grakkit is a Java-based live scripting bridge between Bukkit and Minecraft, powered by GraalVM. To put it simply, you can use it to access the Paper API from within Minecraft, using JavaScript. Continue reading to learn how Grakkit got started, or pick another page listed at the top to learn more about the core functionality of the aforementioned plugin.
+Grakkit is a Java-based live scripting bridge between Bukkit and Minecraft, powered by GraalVM. To put it simply, you can use it to access the Paper API from within Minecraft, using JavaScript. Continue reading to learn how Grakkit got started, or pick another page listed at the top to learn more about the core functionality.
 
 # Origins
 The following 3 paragraphs are told from hb432's perspective.
