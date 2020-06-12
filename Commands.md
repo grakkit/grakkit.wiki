@@ -7,7 +7,7 @@ There are two types of custom commands: Registered (sync) and Unregistered (asyn
 
 Files in the scripts folder are an ideal location to add custom commands, as they will be registered to the server. Modules can do this as well... if they're required from a file in the scripts folder. Basically, the custom command code execution must somehow be connected to the scripts folder.
 
-# Example Code
+# Examples
 This script will add the `/smite` command (inspired by essentials):
 ```javascript
 core.command({
