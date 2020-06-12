@@ -2,6 +2,8 @@
 
 Basics | [Create Your Own](https://github.com/hb432/grakkit/wiki/Create-Your-Own) | [Pro Tips](https://github.com/hb432/grakkit/wiki/Pro-Tips)
 
+# Say Hello To Modules
+
 The module system is what sets Grakkit apart. Modules can be installed and updated from GitHub, and can be uploaded and downloaded by anybody. To install a module to your server, simply use `/grakkit add <repo>`. If you wanted to download the module hosted at [https://github.com/grakkit/example](https://github.com/grakkit/example) for example, you'd use `/grakkit add grakkit/example` to download it to the server.
 
 Once you've downloaded a module, you can import it with `core.import(<repo>)`. Following up the example above, you'd use `core.import('grakkit/example')` to import that module. The `core.import` method is functionally the same as `require` -- it returns the "exports" of the imported file. The export method however is completely different than CommonJS, but we'll get into that in the "Create Your Own" page.
