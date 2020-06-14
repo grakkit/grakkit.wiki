@@ -34,7 +34,7 @@ Note how the last element is in all caps. This is how enum members are formatted
 
 So far, we've been using `EntityType` as an example. However, there are enums for just about everything in the game, from `PotionEffectType` to `Material`, and even `Environment` (which is another word for overworld, nether, end, etc.). The point is, with most functions tied to the API, you can't just input a string. It needs to be a member from the correct enum.
 
-# Types - Interfaces & Members
+# Types - Interfaces (And Members)
 An interface is... well, think of it this way. The `self` variable in the `/js` command refers to your player -- which is an object extended from the `org.bukkit.entity.Player` interface. If you type `self.` into the `/js` command, you'll see tab completions for all the functions and properties you can access from there, but it's not really explained what these do. For that, you'd have to head on over to the [javadocs page](https://papermc.io/javadocs/paper/1.15/org/bukkit/entity/Player.html) for that interface.
 
 As you can see, there's so much more than you might think, just in this one interface alone. We've got functions for getting health, effects, armor, inventory contents, fly speed, hunger bar info, the player's clientside weather, their spectator target, heck, even their COMPASS TARGET can be seen. And to top it all off, most of these values can not only be retrieved, but you can also set them yourself. And that's just a single interface out of a wide array. You have near-unlimited control of everything, and this is where that "full potential" really begins to show itself.
