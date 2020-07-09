@@ -5,7 +5,7 @@
 # Custom Commands
 There are two types of custom commands: Registered (sync) and Unregistered (async). A registered command can provide tab-completions, while an unregistered command can't.
 
-Files in the scripts folder are an ideal location to add custom commands, as they will be registered to the server. Modules can do this as well... if they're required from a file in the scripts folder. Basically, the custom command code execution must somehow be connected to the scripts folder.
+The user script is an ideal location to add custom commands, as they will be registered to the server. Modules can do this as well... if they're imported from the user script. Basically, the custom command code execution must somehow be connected to the user script.
 
 # Examples
 This script will add the `/smite` command (inspired by essentials):
@@ -13,6 +13,7 @@ This script will add the `/smite` command (inspired by essentials):
 core.command({
    name: 'smite',
    usage: '/smite <target>',
+   permission: 'example.command.smite',
    execute: (player, target) => {
       if (target) {
          const instance = server.getPlayer(target);
@@ -37,6 +38,7 @@ This script adds 4 new commands for switching gamemodes (`/gms`, `/gmc`, `/gma`,
 const modes = Java.type('org.bukkit.GameMode');
 core.command({
    name: 'gms',
+   permission: 'example.command.gms',
    execute: (player) => {
       player.setGameMode(modes.SURVIVAL);
       player.sendMessage('\u00a77You are now in \u00a7fsurvival \u00a77mode.');
@@ -44,6 +46,7 @@ core.command({
 });
 core.command({
    name: 'gmc',
+   permission: 'example.command.gmc',
    execute: (player) => {
       player.setGameMode(modes.CREATIVE);
       player.sendMessage('\u00a77You are now in \u00a7fcreative \u00a77mode.');
@@ -51,6 +54,7 @@ core.command({
 });
 core.command({
    name: 'gma',
+   permission: 'example.command.gma',
    execute: (player) => {
       player.setGameMode(modes.ADVENTURE);
       player.sendMessage('\u00a77You are now in \u00a7fadventure \u00a77mode.');
@@ -58,6 +62,7 @@ core.command({
 });
 core.command({
    name: 'gmsp',
+   permission: 'example.command.gmsp',
    execute: (player) => {
       player.setGameMode(modes.SPECTATOR);
       player.sendMessage('\u00a77You are now in \u00a7fspectator \u00a77mode.');

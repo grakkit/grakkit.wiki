@@ -2,7 +2,9 @@
 
 [Basics](https://github.com/hb432/grakkit/wiki/Grakkit) | Scripts | [Commands](https://github.com/hb432/grakkit/wiki/Commands) | [Events](https://github.com/hb432/grakkit/wiki/Events) | [Data](https://github.com/hb432/grakkit/wiki/Data)
 
-# The Scripts Folder
-When Grakkit first initializes, a `scripts` folder is created inside `plugins/grakkit`. Any files in the top level of this folder will be parsed as JavaScript when the plugin loads, in alphabetical order. (sorted by file name)
+# The User Script
+When Grakkit first initializes, a user script called `user.js` is created inside `plugins/grakkit`. This file is evaluated synchronously during a start, restart, reload, or refresh, and is generally where you'd want to put custom code.
 
-Since only the top-level scripts are evaluated, importing scripts from subfolders can be a great way to control when certain code is executed. And no, that wasn't a jab at ScriptCraft's plugins folder.
+Anyways, you can use ES import/export syntax to load other files from this user script, or you can just code everything in one file... I mean, it's up to you. To change the location of this script, you can use `/grakkit script <name>` and the script file will be moved. If you delete or rename the script file, it will be re-generated at its original location.
+
+This user script generally contains a TypeScript import at the top for modules which export definitions. This can be deleted without losing any functionality in your code, but some code editors, mainly vscode, use this to provide better IntelliSense completions.
