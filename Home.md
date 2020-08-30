@@ -1,4 +1,4 @@
-## Home | [How To](https://github.com/grakkit/grakkit/wiki/HowTo-Basics) | [How It Works](https://github.com/grakkit/grakkit/wiki/HowItWorks-Basics)
+## Home | [How To](https://github.com/grakkit/grakkit/wiki/HowTo) | [How It Works](https://github.com/grakkit/grakkit/wiki/HowItWorks)
 
 # Wiki Home for Grakkit 'core'
 
