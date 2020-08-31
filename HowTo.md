@@ -2,89 +2,91 @@
 
 Basics | [Events](https://github.com/hb432/grakkit/wiki/HowTo-Events)
 
-# How To ....
+**Preface:** This page contains information on how to do specific things within grakkit. **This is a work in progress and will be improved with time.**
 
-## Preface!
+# How To...
 
-Right now this is a WORK-IN-PROGRESS dumping ground of content that will be moved into other files, documented, etc.
-
-This is not intended for a commit upstream.
-
-
-## Get a Java Static Class reference
-
-```ts
-const FileOutputStream = Java.type('java.io.FileOutputStream');
-const URL = Java.type('java.net.URL');
-const Bukkit = Java.type('org.bukkit.Bukkit');
+### ...Import Java classes
+```js
+const ItemStack = core.type('org.bukkit.inventory.ItemStack');
+const WorldCreator = core.type('org.bukkit.WorldCreator');
 ```
 
-
-### Get the Bukkit Server
-
-```ts
-const Bukkit = Java.type('org.bukkit.Bukkit');
-const server = Bukkit.getServer(); // static method
+### ...Get a reference to the Bukkit server
+```js
+// the "server" variable is defined in the global scope
+const server = global.server;
+```
+**or**
+```js
+const Bukkit = core.type('org.bukkit.Bukkit');
+const server = Bukkit.getServer();
 ```
 
-### Get a reference to the current plugin
-
-```ts
+### ...Get a reference to grakkit's plugin instance
+```js
+const plugin = core.plugin;
+```
+**or**
+```js
+const plugin = core.manager.getPlugin('grakkit');
+```
+**or**
+```js
 const manager = server.getPluginManager();
 const plugin = manager.getPlugin('grakkit');
 ```
-or
-```ts
-const plugin = core.plugin;
+
+# With an event listener...
+```js
+core.event('org.bukkit.player.PlayerJoinEvent', (event) => { ... })
 ```
 
-## With an Event:
-
-```ts
-core.event('namespace.EventName', (event) => { ... }
+### ...Get a player's current world
+```js
+const player = event.getPlayer(); // type: Player
+const location = player.getLocation(); // type: Location
+const world = location.getWorld(); // type: World
+const name = world.getName(); // type: String
 ```
 
-### Get Player World
-
-```ts
-const player = event.getPlayer(); // type Player
-const location = player.getLocation(); // type Location
-const world = location.getWorld(); // type World
-```
-
-### Get Player Coordinates
-
-
-```ts
+### ...Get a player's current coordinates
+```js
 const player = event.getPlayer();
 const location = player.getLocation();
-const x = location.getX(); // type Number
+const x = location.getX();
 const y = location.getY();
 const z = location.getZ();
 ```
 
-### Auto-evaluate all scripts in a folder
-Put this at the end of user.js
+# Useful Scripts To...
 
-```ts
-const walk = (io) => {
-   if (io.isDirectory()) {
-      [ ...io.listFiles() ].forEach(walk);
-   } else {
-      const path = io.getPath();
-      console.log(`evaluating... ${path}`);
-      core.file(path).parse();
+### ...Auto-evaluate all scripts in a folder recursively
+```js
+const folder = core.root.file('/example').dir();
+core.chain(folder, (folder, walk) => {
+   if (folder.io.isDirectory()) {
+      folder.execute();
+      folder.children.forEach(walk);
    }
-};
-
-walk(core.file(core.root, 'scripts').dir());
+});
 ```
 
+### ...Extend a Java class and override its methods
+```js
+const JavaPlugin = core.type('org.bukkit.plugin.java.JavaPlugin');
+const CustomPlugin = Java.extend(JavaPlugin, {
+   onEnable: () => {
+      console.log('Plugin has been loaded!');
+   },
+   onDisable: () => {
+      console.log('Plugin has been un-loaded!');
+   }
+});
+```
 
+### Class derivation, subclassing, inheritance, etc
 
+There are effectively infinite ways to code, access objects, and invoke methods. I think it's helpful to point that we can use the method of an extended type on a derived type. For example, the Witch interface derives from RangedEntity, so we can use witch.setChargingAttack(true). Since RangedEntity itself derives from LivingEntity, we can also use witch.getRemainingAir(). To avoid questions like "I know how to get air for a Witch but how do I get air for a Dolphin?" we should always guide developers toward documentation, to see that both Witch and Dolphin are LivingEntity types, and all of these have the same common features.
 
-## Class derivation, subclassing, inheritance, etc
-
-There are a million ways to use code, access objects, and invoke methods. I think it's helpful to point out once in a while that we can use the method of an extended type on a derived type. For example, the Witch interface derives from RangedEntity, so we can use witch.setChargingAttack(true). And RangedEntity derives from LivingEntity, so we can use witch.getRemainingAir(). To avoid questions like "I know how to get air for a Witch but how do I get air for a Dolphin?" we should always guide developers toward docs, to see that both Witch and Dolphin are LivingEntity types, and all of these have the same common features.
-
-Example: https://thekinrar.fr/papyrus/apidocs/index.html?org/bukkit/entity/LivingEntity.html
+Example: https://papermc.io/javadocs/paper/1.16/org/bukkit/entity/LivingEntity.html
