@@ -1,5 +1,9 @@
-## Home | [How It Works](HowItWorks) | [How To](HowTo) | 
-<!-- HowItWorks moved before HowTo, in order of required knowledge -->
+## Home
+
+In This Section  
+| [How It Works](HowItWorks)  
+| [How To](HowTo)  
+| [Full Samples](Samples)
 
 # Grakkit Wiki Home
 

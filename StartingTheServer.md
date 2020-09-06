@@ -1,4 +1,4 @@
-## [Home](Home) | Starting The Server
+## [Home](Home) | [How To](HowTo) | Start The Server
 
 Starting the Minecraft server is no different with Grakkit and GraalVM than it is for any other Java application. However we hope the detail here clarifies exactly how this works for those who are getting started.
 

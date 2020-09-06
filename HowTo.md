@@ -1,9 +1,9 @@
-## [Home]() | How To
+## [Home](Home) | How To
 
-Basics  
-   | [How It Works](HowItWorks)  
-   | [Writing Code](WritingCode)  
-   | [Events](HowTo-Events)  
+In This Section  
+| [Starting The Server](StartingTheServer)  
+| [Writing Code](WritingCode)  
+| [Events](Events)
 
 **Preface:** This page contains information on how to do specific things within grakkit. **This is a work in progress and will be improved with time.**
 
