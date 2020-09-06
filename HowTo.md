@@ -1,4 +1,4 @@
-## [Home](https://github.com/grakkit/grakkit/wiki) | How To | [How It Works](https://github.com/grakkit/grakkit/wiki/HowItWorks)
+## [Home]() | How To | [How It Works](HowItWorks)
 
 Basics | [Events](https://github.com/hb432/grakkit/wiki/HowTo-Events)
 
@@ -87,6 +87,6 @@ const CustomPlugin = Java.extend(JavaPlugin, {
 
 ### Class derivation, subclassing, inheritance, etc
 
-There are effectively infinite ways to code, access objects, and invoke methods. I think it's helpful to point that we can use the method of an extended type on a derived type. For example, the Witch interface derives from RangedEntity, so we can use witch.setChargingAttack(true). Since RangedEntity itself derives from LivingEntity, we can also use witch.getRemainingAir(). To avoid questions like "I know how to get air for a Witch but how do I get air for a Dolphin?" we should always guide developers toward documentation, to see that both Witch and Dolphin are LivingEntity types, and all of these have the same common features.
+There are effectively infinite ways to code, access objects, and invoke methods. I think it's helpful to point out that we can use the method of an extended type on a derived type. For example, the Witch interface derives from RangedEntity, so we can use witch.setChargingAttack(true). Since RangedEntity itself derives from LivingEntity, we can also use witch.getRemainingAir(). To avoid questions like "I know how to get air for a Witch but how do I get air for a Dolphin?" we should always guide developers toward documentation, to see that both Witch and Dolphin are LivingEntity types, and all of these have the same common features.
 
 Example: https://papermc.io/javadocs/paper/1.16/org/bukkit/entity/LivingEntity.html

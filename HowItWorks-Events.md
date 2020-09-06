@@ -1,3 +1,3 @@
-## [Home](https://github.com/grakkit/grakkit/wiki) | [How To](https://github.com/grakkit/grakkit/wiki/HowTo) | How It Works
+## [Home]() | [How To](HowTo) | How It Works
 
-[Basics](https://github.com/hb432/grakkit/wiki/HowItWorks) | Events
+[Basics](HowItWorks) | Events
