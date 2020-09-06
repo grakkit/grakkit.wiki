@@ -1,12 +1,16 @@
-## Home | [How To](https://github.com/grakkit/grakkit/wiki/HowTo) | [How It Works](https://github.com/grakkit/grakkit/wiki/HowItWorks)
+## Home | [How It Works](https://github.com/grakkit/grakkit/wiki/HowItWorks) | [How To](https://github.com/grakkit/grakkit/wiki/HowTo) | 
+<!-- HowItWorks moved before HowTo, in order of required knowledge -->
 
-### **IMPORTANT: This wiki is under development, and not ready for public use!**
+# Grakkit Wiki Home
 
-# Wiki Home for Grakkit 'core'
+## Notes
 
-This wiki serves as home for developer documentation for the [Grakkit Plugin for Minecraft](https://github.com/grakkit/grakkit).
+- This wiki is under development. Your patience is appreciated as it is written, corrected, and refined.
+- This wiki serves all audiences :
+  - Developers of grakkit/core
+  - Developers who wish to create their own Minecraft plugins
+  - Players and Administrators who are curious about the internals
+  - If there is another audience, please create an Issue ticket.
+- For all comments and requests ... please create an Issue ticket.
+- Related discussion is welcome in the [Discord server](https://discord.gg/rCvKTKg).
 
-Plans:
-
-1) Continue the HowDoesItWork page, maybe break it up into more pages.
-2) Add HowTo pages with many usage examples.
