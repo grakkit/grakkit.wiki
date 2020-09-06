@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](Home)
 * [HowItWorks](HowItWorks)
   * [Events](HowItWorks-Events)
 * [HowTo](HowTo)

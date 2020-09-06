@@ -1,4 +1,4 @@
-## Home | [How It Works](https://github.com/grakkit/grakkit/wiki/HowItWorks) | [How To](https://github.com/grakkit/grakkit/wiki/HowTo) | 
+## Home | [How It Works](HowItWorks) | [How To](HowTo) | 
 <!-- HowItWorks moved before HowTo, in order of required knowledge -->
 
 # Grakkit Wiki Home

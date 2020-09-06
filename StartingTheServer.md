@@ -1,3 +1,4 @@
+## [Home](Home) | Starting The Server
 
 Starting the Minecraft server is no different with Grakkit and GraalVM than it is for any other Java application. However we hope the detail here clarifies exactly how this works for those who are getting started.
 
@@ -12,7 +13,7 @@ The components involved in starting your Minecraft server to use Grakkit are as 
 
 ## Java Virtual Machine
 
-All Java programs run within a container called the Java Virtual Machine. This JVM is started by executing the 'java' program. That program usually comes from from Oracle, but as noted in [HowItWorks](), the Java/JavaScript integration used in Grakkit comes from the JVM provideed in GraalVM. The GraalVM package includes the 'java' program that we need.
+All Java programs run within a container called the Java Virtual Machine. This JVM is started by executing the 'java' program. That program usually comes from from Oracle, but as noted in [HowItWorks](HowItWorks), the Java/JavaScript integration used in Grakkit comes from the JVM provideed in GraalVM. The GraalVM package includes the 'java' program that we need.
 
 When you unzip GraalVM into your system, note the folder that contains it. For this example, let's call this C:\programs\GraalVM. In that folder is another folder, \bin. And java.exe is in bin.
 

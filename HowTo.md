@@ -1,6 +1,9 @@
-## [Home]() | How To | [How It Works](HowItWorks)
+## [Home]() | How To
 
-Basics | [Events](https://github.com/hb432/grakkit/wiki/HowTo-Events)
+Basics  
+   | [How It Works](HowItWorks)  
+   | [Writing Code](WritingCode)  
+   | [Events](HowTo-Events)  
 
 **Preface:** This page contains information on how to do specific things within grakkit. **This is a work in progress and will be improved with time.**
 

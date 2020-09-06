@@ -1,6 +1,6 @@
-## [Home](https://github.com/grakkit/grakkit/wiki) | [How To](https://github.com/grakkit/grakkit/wiki/HowTo) | How It Works
+## [Home](Home) | [How To](HowTo) | How It Works
 
-Basics | [Events](https://github.com/hb432/grakkit/wiki/HowItWorks-Events)
+Basics | [Events](HowItWorks-Events)
 
 # What is Grakkit?
 

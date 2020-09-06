@@ -1,4 +1,4 @@
-## [Home]() | How To | [Writing Code](WritingCode)
+## [Home](Home) | [How To](HowTo) | Writing Code
 
 There is a simple answer to the question of "How do I write code and use it with Grakkit in Minecraft?" While there are nine detail items here, the process is simple - this information is only numbered for reference.
 
