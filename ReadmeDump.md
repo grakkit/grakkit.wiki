@@ -1,3 +1,5 @@
+## [Home](Home) | [How To](HowTo) | [How It Works](HowItWorks) | [Samples](Samples) | Readme Dump
+
 # Basics
 
 ## The User Script
@@ -15,105 +17,16 @@ Any files in the top level of this folder will be executed directly after the us
 Commands are created and registered with the `core.command` function. Feel free to use the examples below to get started with your own commands.
 
 *Note: Commands will only show tab-completions if they are registered synchronously when the plugin loads.*
-```javascript
-core.command({
-   name: 'smite',
-   // permission required
-   permission: 'example.command.smite',
-   // error that displays if you don't have permissions
-   error: '§cWho do you think you are? Thor?',
-   execute: (player, target) => {
-      if (target) {
-         target = server.getPlayer(target);
-         if (target) {
-            target.getWorld().strikeLightning(target.getLocation());
-            core.send(player, '§6Your target has been smitten.');
-         } else {
-            core.send(player, '§cThat player is offline or does not exist!');
-         }
-      } else {
-         core.send(player, '§cUsage: /smite <target>');
-      }
-   },
-   tabComplete: (player, ...args) => {
-      if (args.length < 2) {
-         const players = [ ...server.getOnlinePlayers() ].map((player) => player.getName());
-         return players.filter((name) => name.includes(args[0]));
-      }
-   }
-});
-
-// urban dictionary definition grabber
-// permission node: (none)
-core.command({
-   name: 'urban',
-   execute: (player, term) => {
-      if (term) {
-         player.sendMessage('§7Searching...');
-         try {
-            const response = core.fetch(`https://api.urbandictionary.com/v0/define?term=${term}`);
-            const json = response.json();
-            if (json) {
-               const entry = json.list[0];
-               if (entry) {
-                  core.send(player, `§6${entry.definition.split('\r\n')[0].replace(/[\[\]]/g, '')}`);
-               } else {
-                  core.send(player, '§cThat word does not have a definition!');
-               }
-            } else {
-               core.send(player, '§cAn error occured in the urban dictionary database!');
-            }
-         } catch (error) {
-            core.send(player, `§cAn error (HTTP ${error}) occured!`);
-         }
-      } else {
-         core.send(player, '§cUsage: /urban <word>');
-      }
-   }
-});
+```
+examples moved to samples/commands
 ```
 
 ## Event Listeners
 Event listeners are just that -- they listen for in-game events, like player deaths, entity spawns, etc. -- and execute code if and when those events take place.
 
 For example, you could log useful information about a player to the console when they connect to the server:
-```javascript
-// detect player join
-core.event('org.bukkit.event.player.PlayerJoinEvent', (event) => {
-   const player = event.getPlayer();
-   const location = player.getLocation();
-   const world = location.getWorld().getName();
-   const lines = [
-      '-----------------------------------',
-      `Name: ${player.getName()}`,
-      `IP Address: ${player.getAddress().getHostName()}`,
-      `Game Mode: ${player.getGameMode().toString()}`,
-      `Location: { x: ${location.getX()}, y: ${location.getY()}, z: ${location.getZ()}, world: ${world} }`,
-      `Health: ${player.getHealth()}/${player.getMaxHealth()}`,
-      `Is Flying: ${player.isFlying() ? 'Yes' : 'No'}`,
-      '-----------------------------------'
-   ];
-   lines.forEach((line) => console.log(line));
-});
 ```
-
-This event listener will allow players "retain" a certain percentage of their items upon death, with items to drop being chosen at random. `/gamerule keepInventory` must be enabled for this to work properly.
-```javascript
-const percentage = 30;
-core.event('org.bukkit.event.player.PlayerRespawnEvent', (event) => {
-   const player = event.getPlayer();
-   const inventory = player.getInventory();
-   inventory.setContents(
-      [ ...inventory.getContents() ].map((item) => {
-         if (percentage / 100 > Math.random()) {
-            return item;
-         } else {
-            item && player.getWorld().dropItemNaturally(player.getLocation(), item);
-            return null;
-         }
-      })
-   );
-});
+examples moved to samples/events
 ```
 
 ## Persistent Data Storage
@@ -125,30 +38,8 @@ That `data` object is now linked to that path. When you refresh, reload, or rest
 
 In the following example, **the `grakkit/jx` module is used** to store a player's inventory with JSON while they're offline. When they log in, the stored data is parsed back into their inventory.
 
-```javascript
-const $ = core.import('@grakkit/jx');
-
-// detect player join
-$('*playerJoin').do((event) => {
-
-   // get player data
-   const player = $(event.getPlayer());
-   const data = core.data(`player/${player.uuid()}/inventory`);
-
-   // load inventory
-   data.items && player.inventory($(data.items));
-});
-
-// detect player quit
-$('*playerQuit').do((event) => {
-
-   // get player data
-   const player = $(event.getPlayer());
-   const data = core.data(`player/${player.uuid()}/inventory`);
-
-   // save inventory
-   data.items = player.inventory().serialize();
-});
+```
+examples moved to samples/data
 ```
 
 # Modules
