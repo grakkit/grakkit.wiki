@@ -1,4 +1,5 @@
-## [Home]() | [How To](HowTo) | Handle Events
+## [Home](Home) | How To | [How It Works](HowItWorks)
+[Index](HowTo) | [Start The Server](HowTo-Start) | Events | [Write Code](HowTo-Code)
 
 A game event is handled by an event listener. Event listeners are just that -- they listen for in-game events, like player deaths, entity spawns, etc. -- and execute code if and when those events take place. In Grakkit, we create an event handler simply by calling a function that includes the name of the event to be handled, and a function with the code to be executed when the event occurs.
 
@@ -28,7 +29,7 @@ The important detail to know here is that your code starts by calling the `event
 - The second parameter is a function which is to be executed when the event fires (occurs). All events are passed an event object that corresponds to the class name. In the above example, the 'org.bukkit.event.player.PlayerJoinEvent' is being handled, and the `event` object will be an instance of 'org.bukkit.event.player.**PlayerJoinEvent**'.
 - To know what you can do with an object of type PlayerJoinEvent, see the Bukkit documentation (similar for Spigot and Paper. For example:  
 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/PlayerJoinEvent.html  
-The PlayerJoinEvent class extends PlayerEvent, which has a getPlayer() method. This is how we know we can use event.getPlayer() in the example above. From the documentation we see the PlayerJoinEvent also includes a method specific to that class, setJoinMessage​(String joinMessage). Use any method defined by the specific event, or by classes that are extended by the current event subclass.
+The PlayerJoinEvent class extends PlayerEvent, which has a getPlayer() method. This is how we know we can use event.getPlayer() in the example above. From the documentation we see the PlayerJoinEvent also includes a method specific to that class, setJoinMessage(String joinMessage). Use any method defined by the specific event, or by classes that are extended by the current event subclass.
 - In summary, to handle an event, specify the event name using the namespace.class path, and check the docs to see the members of the event object that you will receive in your handler.
 
 As another example, the following event listener will allow players "retain" a certain percentage of their items upon death, with items to drop being chosen at random. `/gamerule keepInventory` must be enabled for this to work properly. 

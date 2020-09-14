@@ -1,8 +1,9 @@
-## [Home](Home) | [How To](HowTo) | Write Code
+## [Home](Home) | How To | [How It Works](HowItWorks)
+[Index](HowTo) | [Start The Server](HowTo-Start) | [Events](HowTo-Events) | Write Code
 
 There is a simple answer to the question of "How do I write code and use it with Grakkit in Minecraft?" While there are nine detail items here, the process is simple - this information is only numbered for reference.
 
-1) See [StartingTheServer]() to ensure everything installed correctly.
+1) See [Start The Server](HowTo-Start) to ensure everything installed correctly.
 1) Start Minecraft using the same options as you would for any other Vanilla/Spigot/Paper server. We don't want to recommend Java options here. You can find examples elsewhere.
 1) The Minecraft Console will show lines like this:  
       [09:59:47] [Server thread/INFO]: [grakkit] Enabling grakkit v1.1.2  

@@ -1,9 +1,4 @@
-## Home
-
-In This Section  
-| [How It Works](HowItWorks)  
-| [How To](HowTo)  
-| [Full Samples](Samples)
+## Home | [How To](HowTo) | [How It Works](HowItWorks)
 
 # Grakkit Wiki Home
 

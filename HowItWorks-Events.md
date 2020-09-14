@@ -1,1 +1,2 @@
-## [Home](Home) | [How It Works](HowItWorks) | Events
+## [Home](Home) | [How To](HowTo) | How It Works
+[Index](HowItWorks) | Events

@@ -2,9 +2,8 @@
 * [HowItWorks](HowItWorks)
   * [Events](HowItWorks-Events)
 * [HowTo](HowTo)
-  * [Starting The Server](StartingTheServer)
-  * [Writing Code](WritingCode)
+  * [Start The Server](HowTo-Start)
+  * [Write Code](HowTo-Code)
   * [Events](HowTo-Events)
-* Full Samples
-  * ...
+* [Samples](Samples)
   * ...

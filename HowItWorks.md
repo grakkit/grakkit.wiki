@@ -1,7 +1,5 @@
-## [Home](Home) | How It Works
-
-In This Section  
-| [Events](HowItWorks-Events)
+## [Home](Home) | [How To](HowTo) | How It Works
+Index | [Events](HowItWorks-Events)
 
 
 # What is Grakkit?
