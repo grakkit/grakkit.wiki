@@ -1,7 +1,5 @@
 ## Home | [How To](HowTo) | [How It Works](HowItWorks)
 
-# Grakkit Wiki Home
-
 ## Notes
 
 - This wiki is under development. Your patience is appreciated as it is written, corrected, and refined.
