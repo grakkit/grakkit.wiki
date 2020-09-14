@@ -1,5 +1,5 @@
 ## [Home](Home) | [How To](HowTo) | How It Works
-Index | [Environment](HowItWorks-Environment)
+Index | [Events](HowItWorks-Events)
 
 
 # What is Grakkit?
