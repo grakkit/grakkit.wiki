@@ -1,4 +1,4 @@
-## [Home](Home) | How To | [How It Works](HowItWorks)
+## [Home](Home) | How To | [How It Works](HowItWorks) | [Samples](Samples) | [Readme Dump](ReadmeDump)
 [Index](HowTo) | [Start The Server](HowTo-Start) | [Events](HowTo-Events) | Write Code
 
 # Intro
