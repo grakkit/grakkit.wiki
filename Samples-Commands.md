@@ -17,12 +17,12 @@ core.command({
          target = server.getPlayer(target);
          if (target) {
             target.getWorld().strikeLightning(target.getLocation());
-            core.send(player, '§6Your target has been smitten.');
+            player.sendMessage('§6Your target has been smitten.');
          } else {
-            core.send(player, '§cThat player is offline or does not exist!');
+            player.sendMessage('§cThat player is offline or does not exist!');
          }
       } else {
-         core.send(player, '§cUsage: /smite <target>');
+         player.sendMessage('§cUsage: /smite <target>');
       }
    },
    tabComplete: (player, ...args) => {
@@ -46,18 +46,18 @@ core.command({
             if (json) {
                const entry = json.list[0];
                if (entry) {
-                  core.send(player, `§6${entry.definition.split('\r\n')[0].replace(/[\[\]]/g, '')}`);
+                  player.sendMessage(`§6${entry.definition.split('\r\n')[0].replace(/[\[\]]/g, '')}`);
                } else {
-                  core.send(player, '§cThat word does not have a definition!');
+                  player.sendMessage('§cThat word does not have a definition!');
                }
             } else {
-               core.send(player, '§cAn error occured in the urban dictionary database!');
+               player.sendMessage('§cAn error occured in the urban dictionary database!');
             }
          } catch (error) {
-            core.send(player, `§cAn error (HTTP ${error}) occured!`);
+            player.sendMessage(`§cAn error (HTTP ${error}) occured!`);
          }
       } else {
-         core.send(player, '§cUsage: /urban <word>');
+         player.sendMessage('§cUsage: /urban <word>');
       }
    }
 });
