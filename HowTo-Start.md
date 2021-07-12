@@ -6,10 +6,10 @@ Starting the Minecraft server is no different with Grakkit and GraalVM than it i
 
 ## Components
 The components involved in starting your Minecraft server to use Grakkit are as follows:
-- Java Virtual Machine[»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#java-virtual-machine)
-- Minecraft Server Executable[»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#minecraft-server-executable)
-- Grakkit Plugin[»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#grakkit-plugin)
-- Entry Points[»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#entry-points)
+- [»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#java-virtual-machine) Java Virtual Machine
+- [»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#minecraft-server-executable) Minecraft Server Executable
+- [»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#grakkit-plugin) Grakkit Plugin
+- [»](https://github.com/grakkit/grakkit/wiki/HowTo-Start#entry-points) Entry Points
 
 ## Java Virtual Machine
 All Java programs run within a container called the Java Virtual Machine. This JVM is started by executing the 'java' program. That program usually comes from from Oracle, but as noted in [HowItWorks](HowItWorks), the Java/JavaScript integration used in Grakkit comes from the JVM provideed in GraalVM. The GraalVM package includes the 'java' program that we need.
