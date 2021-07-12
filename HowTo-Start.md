@@ -39,14 +39,7 @@ C:\programs\GraalVM\bin\java -jar servername.jar --java_options....
 Like all other plugins, Grakkit starts with a .jar file under the Minecraft \plugins folder. In the current example that would be:  
 D:\games\minecraft\plugins\grakkit.jar
 
-When the server is started and the grakkit.jar is executed, a folder called 'grakkit' is created under plugins, and a 'scripts' folder is created for your custom JavaScript.
-
-## Grakkit Scripts
-Grakkit creates a default script, ***user.js***. This is your script that is always executed:
-D:\games\minecraft\plugins\grakkit\user.js
-
-After loading ***user.js***, other scripts that you create and get from others are loaded from the scripts folder:  
-D:\games\minecraft\plugins\grakkit\scripts
+When the server is started and the grakkit.jar is executed, a folder called 'grakkit' is created under plugins, and a file named `index.js` is created where Minecraft plugin development in JS begins.
 
 <!--
 ## Intro
@@ -70,15 +63,28 @@ You can find server builds for Paper (recommended) at [Paper Downloads](https://
 
 When first creating a server, it's important to ensure your server build and start script are in the same folder. This folder can be anywhere, hell, it could even be `System32` (don't try this at home kids) but whatever the case may be, the README instructions will provide you with a good installation and start script that works from anywhere.
 
-Please, for the love of (insert name here), don't actually install your server at System32 or any other system directory. It's best to put it in a subfolder, either on your Desktop or in your `Documents` folder.
+Please, for the love of (insert name here), don't actually install your server at System32 or any other system directory. It's best to put it in a convenient subfolder with read/write permissions.
 
 ## Grakkit Plugin
-Like all other plugins, Grakkit works as a `.jar` file in your server's `plugins` folder. Given the `System32` example, this plugin would be located at `C:\Windows\System32\plugins\grakkit.jar`.
+Like all other plugins, Grakkit works as a `.jar` file in your server's `plugins` folder. Given the `System32` example, this plugin would be located at `C:\Windows\System32\plugins\grakkit-<version>.jar`.
 
-As the server starts, `grakkit.jar` is executed, and a folder called `grakkit` is created within the `plugins` folder, along with a ton of other files which make up what's known as the [Grakkit Environment](HowItWorks-Environment).
+As the server starts, `grakkit.jar` is executed, and a folder called `grakkit` is created within the `plugins` folder, along with an index.js file. This is what makes up the bare necessities to the [Grakkit Environment](HowItWorks-Environment).
 
 ## Entry Points
 Generally, the term "Entry Point" refers to a file with access to the environment, and it's no different with Grakkit. Your two main entry points will be `user.js`, a file within `plugins/grakkit`, and `scripts`, a folder within, well, `plugins/grakkit`. Again, following the `System32` example, this file and folder would be located within `C:\Windows\System32\plugins\grakkit`.
 
-When the server starts, `user.js` is executed first, followed immediately by and `.js` files within the `scripts` folder. Those `.js` files do not include anything in a sub-directory of `scripts`.
+When the server starts, `index.js` is executed first, more scripts can be executed by importing them into your index.
+Example:
+/plugins/grakkit/coolPeople.js ```js
+const coolPeople = ["john doe", "joe mama", "da baby"];
+module.exports = {people};```
+
+/plugins/grakkit/index.js ```js
+const coolPeople = require('./coolPeople.js');
+let people = coolPeople.people;
+people.join(" ");
+
+console.log("Cool people: " + people);
+// "Cool people: john doe, joe mama, da baby"
+```
 -->
