@@ -2,6 +2,9 @@
 [Index](HowItWorks) | [Environment](HowItWorks-Environment) | TypeScript
 
 # TypeScript In Grakkit
+[Typescript](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html) is a language built on-top of Javascript. It has all the features of Javascript, support for new features not included in ECMAScript yet (particularly many stage 3 [proposals](https://github.com/tc39/proposals)), and of course TS-specific features like their [type system](https://basarat.gitbook.io/typescript/type-system).
+
+Typescript is whole different territory, so if you haven't delved into it yet we would recommend you first [check it out](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html) or just skip this section.
 
 ## Walk-Through Example
 Add this event handler to user.js. When any player in the game moves, the log shows a message.
@@ -75,4 +78,4 @@ export interface Player extends HumanEntity, Conversable, OfflinePlayer, PluginM
 
 The ***Player*** interface itself does not include an explicit definition for a getName() function, but once again, Player extends HumanEntity, and <u>that</u> prototype includes a definition for getName().
 
-Remember that all of this is purely for the developer's convenience in the VS Code environment. The actual functionality is defined by the Bukkit API, implemented by Spigot, enahanced by Paper, and executed on the Minecraft core. 
+**Remember that all of this is purely for the developer's convenience in the VS Code environment. The actual functionality is defined by the Bukkit API, implemented by Spigot, enahanced by Paper, and executed on the Minecraft core.**
