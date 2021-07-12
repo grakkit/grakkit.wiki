@@ -9,23 +9,17 @@ As seen in the [Java source](https://github.com/grakkit/grakkit/blob/master/src/
 A bootstrap process is used here and later, where files that are not available locally are downloaded from the GitHub repo. So the first time the plugin is loaded, index.js is not present, it is downloaded, and then read.
 
 ## index.js
-As the `main` class in the Java plugin is the place where everything starts, index.js is a single function that initializes the environment. The primary object in this environment is the `core` variable. This object is defined, followed by a single line, `core.init()`.
+index.js is like the Javascript version of a Java plugin's main class. It's where all development begins.
+This is the first file executed when Grakkit enables or re-evaluates scripts using `/js core.reload()`.
 
-The `init()` function executes functions defined in core, to build the environment. It then downloads and loads other key files, primarily the TypeScript prototypes that serve the first goal to enhance the development experience.
-
-The `init()` function also loads a user.js file (initializing it if it doesn't exist).
-
-## user.js
-This is where all of our JavaScript plugins for Minecraft begin. Grakkit loads itself, then it loads and executes user.js. From there our code can load other scripts and assets to enhance game play.
-
-## Start with the Source of the Datatypes
-JavaDocs are scraped from the [Paper repo](https://papermc.io/javadocs/paper/1.16/overview-summary.html) and the text is converted into TypeScript code.
+## How we get Bukkit/Spigot/Paper's APIs tab-completable
+JavaDocs are scraped from the [Paper repo](https://papermc.io/javadocs/paper/1.16/overview-summary.html) and the text is converted into TypeScript code, interpretable by [Visual Studio IntelliCode](https://visualstudio.microsoft.com/services/intellicode/).
 
 Since the text in those JavaDocs does not include implementation code, the code generated in the .ts files does not describe an implementation. The new TypeScript code only provides prototypes to facilitate development.
 
-The generated code is saved in the ***dicts*** folder, in ***classes.d.ts***, ***types.d.ts***, and ***events.d.ts***. These files are then imported by the ***core*** object.
+Basically, while plugin development in JS still possible without tab-completable types, they make it a whole lot easier.
 
-For more info about TypeScript, check out the [TypeScript](HowItWorks-TypeScript) page.
+*For more info about TypeScript, check out the [TypeScript](HowItWorks-TypeScript) page.*
 
 # Plugin Development Starts With user.js
 In user.js we see these lines:
