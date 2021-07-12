@@ -1,1 +1,1 @@
-This wiki is owned and maintained by TonyGravagno (aka CaptainStarbuck) and hb432.
+This wiki is owned and maintained by [CaptainStarbuck](https://github.com/TonyGravagno), [brayjamin](https://github.com/brayjamin), and [hb432](https://github.com/hb432).
