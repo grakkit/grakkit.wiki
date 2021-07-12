@@ -1,5 +1,5 @@
 ## [Home](Home) | How To | [How It Works](HowItWorks) | [Samples](Samples) | [Readme Dump](ReadmeDump)
-[Index](HowTo) | [Start The Server](HowTo-Start) | Events | [Write Code](HowTo-Code)
+[Index](HowTo) | [Start Your Environment](HowTo-Start-Environment) | Events | [Write Code](HowTo-Code)
 
 # Intro
 A game event is handled by an event listener. Event listeners are just that -- they listen for in-game events, like player deaths, entity spawns, etc. -- and execute code if and when those events take place. In Grakkit, we create an event handler simply by calling a function that includes the name of the event to be handled, and a function with the code to be executed when the event occurs.
