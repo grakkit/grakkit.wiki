@@ -1,5 +1,5 @@
 ## [Home](Home) | How To | [How It Works](HowItWorks) | [Samples](Samples) | [Readme Dump](ReadmeDump)
-Index | [Start The Server](HowTo-Start) | [Events](HowTo-Events) | [Write Code](HowTo-Code)
+Index | [Start Your Environment](HowTo-Start-Environment) | [Events](HowTo-Events) | [Write Code](HowTo-Code)
 
 **Preface:** This page contains information on how to do specific things within grakkit. **This is a work in progress and will be improved with time.**
 
