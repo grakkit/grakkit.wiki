@@ -1,4 +1,4 @@
-## [Home](Home) | How To | [How It Works](HowItWorks) | [Samples](Samples) | [Readme Dump](ReadmeDump)
+## [Home](Home) | How To | [How It Works](HowItWorks) | [Samples](Samples) | [More](More)
 [Index](HowTo) | [Start Your Environment](HowTo-Start-Environment) | Events | [Write Code](HowTo-Code)
 
 # Intro
