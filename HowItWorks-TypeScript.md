@@ -1,4 +1,4 @@
-## [Home](Home) | [How To](HowTo) | How It Works | [Samples](Samples) | [Readme Dump](ReadmeDump)
+## [Home](Home) | [How To](HowTo) | How It Works | [Samples](Samples) | [More](More)
 [Index](HowItWorks) | [Environment](HowItWorks-Environment) | TypeScript
 
 # TypeScript In Grakkit
