@@ -64,7 +64,7 @@ module.exports = { people };
 ```js
 const coolPeople = require('./coolPeople.js');
 let people = coolPeople.people;
-people.join(" ");
+people.join(", ");
 
 console.log("Cool people: " + people);
 // "Cool people: john doe, joe mama, da baby"
