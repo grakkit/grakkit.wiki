@@ -2,32 +2,22 @@
 
 # Basics
 
-## The User Script
-Once you've installed the plugin, a `user.js` file will be created within `plugins/grakkit`. This file is your entry point to the world of JavaScript in Minecraft. You can use ES import/export syntax to bring other files into the mix. This file is executed during a refresh, reload, or restart.
+## The Index
+Once you've installed the plugin, an `index.js` file will be created within `plugins/grakkit`. This file is your entry point to the world of JavaScript in Minecraft. You can use ES import/export syntax to bring other files into the mix. This file is executed during a refresh, reload, or restart.
 
 ## IntelliSense Support
 The first time you boot up the server, typescript definition files will be downloaded. These files are used to bring full IntelliSense support, tested with VS code. Using `server`, `core.event`, and `core.type` as your entry points, your code will tab-complete valid methods for bukkit, spigot, and paper classes.
 
 If you're unfamiliar with the server API, experiment around with whatever you can find here, see what does what. A few great places to start are `server.getOnlinePlayers()`, `server.getWorld('world')`, and `server.selectEntities(server.getConsoleSender(), '@e')`.
 
-## The Scripts Folder
-Any files in the top level of this folder will be executed directly after the user script. This makes it easy to import files from elsewhere by just dropping them in this folder.
-
 ## Custom Commands
 Commands are created and registered with the `core.command` function. Feel free to use the examples below to get started with your own commands.
 
 *Note: Commands will only show tab-completions if they are registered synchronously when the plugin loads.*
 ```
-examples moved to samples/commands
-```
 
 ## Event Listeners
 Event listeners are just that -- they listen for in-game events, like player deaths, entity spawns, etc. -- and execute code if and when those events take place.
-
-For example, you could log useful information about a player to the console when they connect to the server:
-```
-examples moved to samples/events
-```
 
 ## Persistent Data Storage
 Let's say you want to store some data, and be able to access that data across a refresh, reload, or restart. The data function accepts a path-like string, such as the following:
@@ -38,10 +28,7 @@ That `data` object is now linked to that path. When you refresh, reload, or rest
 
 In the following example, **the `grakkit/jx` module is used** to store a player's inventory with JSON while they're offline. When they log in, the stored data is parsed back into their inventory.
 
-```
-examples moved to samples/data
-```
-
+<!--
 # Modules
 
 ## Using Modules
@@ -95,4 +82,4 @@ And import like so:
 import test from './example.json';
 
 console.log(`Imported JSON: ${test}`);
-```
+``` -->
