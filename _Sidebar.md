@@ -3,7 +3,7 @@
   * [Environment](HowItWorks-Environment)
   * [TypeScript](HowItWorks-TypeScript)
 * [HowTo](HowTo)
-  * [Start The Server](HowTo-Start)
+  * [Start Your Environment](HowTo-Start-Environment)
   * [Events](HowTo-Events)
   * [Write Code](HowTo-Code)
 * [Samples](Samples)
