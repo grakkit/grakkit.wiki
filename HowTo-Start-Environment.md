@@ -29,7 +29,7 @@ All Java programs run within a container called the Java Virtual Machine. This J
 - You can find server builds for Paper (recommended) at [Paper Downloads](https://papermc.io/downloads), and builds for bukkit/spigot at [GetBukkit](https://getbukkit.org/).
 
 *[Minestom](https://github.com/Minestom/Minestom) extension and [Fabric](https://fabricmc.net/) mod versions of Grakkit have both been theorized, however currently we only support Bukkit-based servers.*\
-*Check out [Other Implementations](OtherImplementations) for alternatives to Grakkit and other information.*
+*Check out [Other Implementations](Other-Implementations) for alternatives to Grakkit and other information.*
 
 When first creating a server, it's important to ensure your server build and start script are in the same folder. This folder can be anywhere, hell, it could even be `System32` (don't try this at home kids) but whatever the case may be, the README instructions will provide you with a good installation and start script that works from anywhere.
 
