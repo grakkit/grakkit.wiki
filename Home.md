@@ -1,4 +1,4 @@
-## Home | [How To](HowTo) | [How It Works](HowItWorks) | [Samples](Samples) | [Readme Dump](ReadmeDump)
+## Home | [How To](HowTo) | [How It Works](HowItWorks) | [Samples](Samples) | More
 
 For a quick guide to getting started, check out [Start Your Environment](https://github.com/grakkit/grakkit/wiki/HowTo-Start-Environment).
 ## Notes
