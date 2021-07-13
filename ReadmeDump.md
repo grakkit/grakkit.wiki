@@ -1,4 +1,5 @@
-## [Home](Home) | [How To](HowTo) | [How It Works](HowItWorks) | [Samples](Samples) | Readme Dump
+## [Home](Home) | [How To](HowTo) | [How It Works](HowItWorks) | [Samples](Samples) | More
+[Index](More) | [Other Implementations](Other-Implementations) | Readme Dump]
 
 # Basics
 
