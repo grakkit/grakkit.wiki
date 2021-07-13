@@ -19,7 +19,7 @@ The components involved in starting your Minecraft server to use Grakkit are as 
 **NOTES**
 - ~~We recommend using [GraalVM](https://github.com/graalvm/graalvm-ce-builds/releases/), however Modern Grakkit can run on the standard Java VM~~\
 Grakkit no longer benefits from using Graal externally, as as the components needed are packaged directly into the plugin!
-- For +1.17 servers, remember to use Java 16 or newer! Compatibility will **not** break, as Graal JVM/JDK is packaged with the plugin.
+- For 1.17+ servers, remember to use Java 16 or newer! Compatibility will **not** break, as Graal JVM/JDK is packaged with the plugin.
 
 All Java programs run within a container called the Java Virtual Machine. This JVM is started by executing the 'java' program. That program usually comes from from Oracle, but as noted in [HowItWorks](HowItWorks), the Java/JavaScript integration used in Grakkit comes from the JVM provideed in GraalVM. The GraalVM package includes the 'java' program that we need.
 
