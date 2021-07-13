@@ -36,7 +36,7 @@ For those who are aware of environment variables like JAVA_HOME and JAVA_PATH, t
 There is no conflict with your default Java installation, no cross-execution, no interruption of your other programs. This is completely isolated.
 
 ## Minecraft Server Executable
-- Grakkit supports all versions of Minecraft the Bukkit API implements!\
+- Grakkit supports all versions of Minecraft the Bukkit API implements!
 - You can find server builds for Paper (recommended) at [Paper Downloads](https://papermc.io/downloads), and builds for bukkit/spigot at [GetBukkit](https://getbukkit.org/).
 
 *[Minestom](https://github.com/Minestom/Minestom) extension and [Fabric](https://fabricmc.net/) mod versions of Grakkit have both been theorized, however currently we only support Bukkit-based servers.*
