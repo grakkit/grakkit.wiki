@@ -6,7 +6,7 @@ Grakkit operates under the Bukkit API. This includes Bukkit, Spigot, Paper, and 
 
 However, lots of Grakkit's core code doesn't depend on it, like the JS interpreter itself. In fact, the /js command should work on other APIs, minus the command itself. The underlying fundamentals are almost entirely Bukkit-independent.
 
-This means it's very possible Grakkit could be replicated to support other popular projects, like Fabric, Minestom, Forge, Sponge, and more.
+This means it's very possible Grakkit could be modified to support other popular projects, like Fabric, Minestom, Forge, Sponge, and more.
 
 Disclaimer: **Don't get your hopes up.** It's entirely possible this never happens and Grakkit continues to be a Bukkit plugin.
 
