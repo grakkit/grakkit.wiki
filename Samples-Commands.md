@@ -1,4 +1,4 @@
-## [Home](Home) | [How To](HowTo) | [How It Works](HowItWorks) | Samples | [Readme Dump](ReadmeDump)
+## [Home](Home) | [How To](HowTo) | [How It Works](HowItWorks) | Samples | [More](More)
 [Index](Samples) | [Events](Samples-Events) | Commands | [Data](Samples-Data)
 
 # Code
