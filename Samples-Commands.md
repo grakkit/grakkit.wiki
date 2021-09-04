@@ -3,26 +3,26 @@
 
 # Code
 ```javascript
-// smite a player
-// inspired by essentials
-// permission node: (example.command.smite)
+// bless a player
+// permission node: (example.command.bless)
 core.command({
-   name: 'smite',
+   name: 'bless',
    // permission required
-   permission: 'example.command.smite',
+   permission: 'example.command.bless',
    // error that displays if you don't have permissions
-   error: '§cWho do you think you are? Thor?',
+   error: '§cYou are not yet skilled enough to cast the blessing!',
    execute: (player, target) => {
       if (target) {
          target = server.getPlayer(target);
          if (target) {
-            target.getWorld().strikeLightning(target.getLocation());
-            player.sendMessage('§6Your target has been smitten.');
+            target.sendMessage('Take this blessing, because you are awesome!');
+            target.setHealth(target.getMaxHealth());
+            player.sendMessage('§6Your target has been blessed.');
          } else {
             player.sendMessage('§cThat player is offline or does not exist!');
          }
       } else {
-         player.sendMessage('§cUsage: /smite <target>');
+         player.sendMessage('§cUsage: /bless <target>');
       }
    },
    tabComplete: (player, ...args) => {
