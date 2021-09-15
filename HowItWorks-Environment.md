@@ -4,7 +4,7 @@
 # How Grakkit Does What It Does
 
 ## The Minecraft Plugin
-As seen in the [Java source](https://github.com/grakkit/grakkit/blob/master/src/main/java/grakkit/main.java), Grakkit starts as just another plugin. This plugin reads the index.js file, initializes a JavaScript interpreter, then loads and executes the script.
+As seen in the [Java source](https://github.com/grakkit/grakkit/blob/master/paper/src/main/java/grakkit/Main.java), Grakkit starts as just another plugin. This plugin reads the index.js file, initializes a JavaScript interpreter, then loads and executes the script.
 
 ## index.js
 index.js is like the Javascript version of a Java plugin's main class. It's where all development begins.
