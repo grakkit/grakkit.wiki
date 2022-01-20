@@ -38,7 +38,7 @@ const plugin = manager.getPlugin('grakkit');
 
 # With an event listener...
 ```js
-core.event('org.bukkit.player.PlayerJoinEvent', (event) => { ... })
+core.event('org.bukkit.event.player.PlayerJoinEvent', (event) => { ... })
 ```
 
 ### ...Get a player's current world
